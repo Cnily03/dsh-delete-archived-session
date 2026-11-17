@@ -31,6 +31,8 @@ const en: Dictionary = {
   'menu.armTitle': 'Permanently delete',
   'notice.failed': 'Could not delete the Session: {reason}',
   'notice.notArchived': 'The Session is no longer archived.',
+  'notice.busy': 'The Session is still finishing its work; try again once it goes idle.',
+  'notice.partial': 'Deleted, but some cleanup steps did not finish: {reason}',
 }
 
 const zh: Dictionary = {
@@ -43,6 +45,8 @@ const zh: Dictionary = {
   'menu.armTitle': '彻底删除',
   'notice.failed': '无法删除该会话：{reason}',
   'notice.notArchived': '该会话已不再处于归档状态。',
+  'notice.busy': '该会话仍在收尾工作，待其空闲后重试。',
+  'notice.partial': '已删除，但部分清理步骤未完成：{reason}',
 }
 
 /** The two shipped-language dictionaries, keyed by locale. */
