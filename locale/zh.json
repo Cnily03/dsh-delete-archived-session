@@ -16,6 +16,8 @@
   },
   "notice": {
     "failed": "无法删除该会话：{reason}",
-    "notArchived": "该会话已不再处于归档状态。"
+    "notArchived": "该会话已不再处于归档状态。",
+    "busy": "该会话仍在收尾工作，待其空闲后重试。",
+    "partial": "已删除，但部分清理步骤未完成：{reason}"
   }
 }

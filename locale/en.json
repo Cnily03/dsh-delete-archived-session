@@ -16,6 +16,8 @@
   },
   "notice": {
     "failed": "Could not delete the Session: {reason}",
-    "notArchived": "The Session is no longer archived."
+    "notArchived": "The Session is no longer archived.",
+    "busy": "The Session is still finishing its work; try again once it goes idle.",
+    "partial": "Deleted, but some cleanup steps did not finish: {reason}"
   }
 }
