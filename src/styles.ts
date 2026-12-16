@@ -12,8 +12,12 @@
 /** Plugin-owned, version-stable class for the row delete button. */
 export const ROW_BUTTON_CLASS = 'adsd_rowButton'
 
-/** The injected stylesheet text. */
-export const CSS = [
+/**
+ * The injected stylesheet text. Use a plugin-specific name in the client bundle:
+ * an unrenamed top-level `CSS` binding shadows the browser's `window.CSS`,
+ * breaking menu positioning in the shared Web UI.
+ */
+export const ROW_ACTION_CSS = [
   // Replicate the shipped row icon button (24px box, radius-xs, -4px inset,
   // tertiary label brightening to primary on hover) from theme tokens, so no
   // hashed CSS-module class is referenced.
