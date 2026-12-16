@@ -12,7 +12,7 @@
  */
 import { ARM_MS, dictionaries, ICON_SIZE, NOTICE_MS, NS, ROUTE } from './locale'
 import { createNoticeStore, type Notice, type NoticeStore } from './notice-store'
-import { CSS, ROW_BUTTON_CLASS } from './styles'
+import { ROW_ACTION_CSS, ROW_BUTTON_CLASS } from './styles'
 import type { RemoveOutcome, RemoveSession, SessionId, Translate } from './types'
 
 /** The runtime `require` the module loader injects. */
@@ -237,7 +237,7 @@ window.__ModuleLoader__.load({
         const tag = document.createElement('style')
         tag.dataset.plugin = 'dsh-delete-archived-session'
         tag.dataset.pluginCss = 'dsh-delete-archived-session/row-action.css'
-        tag.textContent = CSS
+        tag.textContent = ROW_ACTION_CSS
         // Lower specificity than the reused shipped class: the plugin style
         // only layers the armed tint, so it must come after the module CSS.
         document.head.appendChild(tag)

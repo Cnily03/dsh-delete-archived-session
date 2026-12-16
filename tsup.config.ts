@@ -12,7 +12,8 @@ export default defineConfig({
   // The client resolves react and the shipped UI primitives through the module
   // loader's injected `require` at runtime, so they must never be bundled.
   external: ['react', 'react-dom', '@deepseek-ai/dsh-client-ui-primitives'],
-  // Readable output; the Host reads these files directly, not through a minifier.
+  // The Host reads these files directly, not through a minifier. Minifying the
+  // client also mangles top-level names into the browser's window.CSS namespace.
   minify: false,
   dts: false,
   splitting: false,
